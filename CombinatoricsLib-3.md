@@ -1,6 +1,7 @@
 This is a new implementation of the combinatorics library for Java 8. The previous versions of the library can 
 be found [here](https://github.com/dpaukov/combinatoricslib).
 
+#Release version
 Latest release version is [v3.0.0](https://github.com/dpaukov/combinatoricslib3/wiki/v3.0.0) is available through The Maven Central Repository [here](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.github.dpaukov%22%20AND%20a%3A%22combinatoricslib3%22).
 Just include the following section into your `pom.xml` file to start using the library:
 
@@ -12,3 +13,5 @@ Just include the following section into your `pom.xml` file to start using the l
 </dependency>
 ```
 
+#Development version
+Current development version is [v.3.1.0](https://github.com/dpaukov/combinatoricslib3/wiki/v3.1.0)
