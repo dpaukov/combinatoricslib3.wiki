@@ -16,3 +16,6 @@ Just include the following section into your `pom.xml` file to start using the l
 
 ##Development version
 Current development version is [v.3.1.0](https://github.com/dpaukov/combinatoricslib3/wiki/v3.1.0)
+
+##Example
+You can look at the example project to see how to use combinatoricslib3 [combinatoricslib3-example](https://github.com/dpaukov/combinatoricslib3-example)
