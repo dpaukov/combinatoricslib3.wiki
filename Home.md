@@ -14,8 +14,8 @@ Just include the following section into your `pom.xml` file to start using the l
 </dependency>
 ```
 
-##Development version
+## Development version
 Current development version is [v.3.2.1](https://github.com/dpaukov/combinatoricslib3/wiki/v3.2.1)
 
-##Example
+## Example
 You can look at the example project to see how to use combinatoricslib3 [combinatoricslib3-example](https://github.com/dpaukov/combinatoricslib3-example)
